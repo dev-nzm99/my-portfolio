@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Nazmul Islam</title>
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/themes.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/projects.js" defer></script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header class="site-header"><nav class="container nav-shell" aria-label="Primary navigation">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">NI</span><span>Nazmul Islam</span></a>
+<ul class="nav-links" id="main-navigation"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="contact.html">Contact</a></li></ul>
+<div class="nav-actions"><button type="button" class="icon-button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i></button><button type="button" class="icon-button menu-toggle" aria-label="Toggle navigation" aria-controls="main-navigation" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button></div>
+</nav></header>
+<main id="main-content">
+<section class="page-hero"><div class="container"><p class="eyebrow"><i class="bi bi-folder2-open" aria-hidden="true"></i> Projects</p><h1>Ideas, code &amp; projects.</h1><p>Explore my featured GitHub repositories, their purpose, technical approach and implementation.</p></div></section>
+<section class="section-space"><div class="container"><div class="section-top"><div><h2>Project portfolio</h2><p>Three projects across compiler design and mobile application development.</p></div><a class="btn-site btn-text" href="https://github.com/dev-nzm99" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> GitHub profile <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div>
+<div class="project-filter" role="group" aria-label="Filter projects"><button class="filter-button" type="button" data-filter="all" aria-pressed="true">All projects</button><button class="filter-button" type="button" data-filter="compiler" aria-pressed="false">Compiler</button><button class="filter-button" type="button" data-filter="mobile" aria-pressed="false">Mobile apps</button><span class="ms-md-auto small" id="project-count" aria-live="polite"></span></div>
+<div class="row g-4" data-project-grid="all"></div><noscript><div class="row g-4"><div class="col-12 col-md-6 col-lg-4"><article class="project-card"><img src="assets/images/projects/banglacompiler.webp" alt="BanglaCompiler project artwork" class="project-image"><div class="project-body"><h3>BanglaCompiler</h3><p>A C# compiler translating Bangla-keyword Sohoj source into Python 3.</p><a href="https://github.com/dev-nzm99/BanglaCompiler" class="btn-site btn-outline-site">GitHub</a></div></article></div><div class="col-12 col-md-6 col-lg-4"><article class="project-card"><img src="assets/images/projects/lubeacon.webp" alt="LUBeacon project artwork" class="project-image"><div class="project-body"><h3>LUBeacon</h3><p>Smart attendance with QR code and BLE proximity, using Flutter and Firebase.</p><a href="https://github.com/dev-nzm99/LUBeacon" class="btn-site btn-outline-site">GitHub</a></div></article></div><div class="col-12 col-md-6 col-lg-4"><article class="project-card"><img src="assets/images/projects/riddly.webp" alt="Riddly project artwork" class="project-image"><div class="project-body"><h3>Riddly</h3><p>Flutter learning app with flashcards and interactive quizzes.</p><a href="https://github.com/dev-nzm99/Riddly" class="btn-site btn-outline-site">GitHub</a></div></article></div></div></noscript>
+<p class="small mt-4 mb-0">Project information is based on the linked repository's documentation and source files. The compiler artwork is an illustration; app images contain repository screenshots.</p>
+</div></section>
+<div class="container"><section class="cta-panel"><div><h2>Interested in my work?</h2><p>Visit the repositories for the source or get in touch to discuss a project.</p></div><a class="btn-site" href="contact.html">Contact me <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></section></div>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-top">
+  <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">NI</span>Nazmul Islam</a><p>Aspiring software engineer · CSE student</p></div>
+  <nav aria-label="Footer navigation"><ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  <div class="social-links"><a href="https://github.com/dev-nzm99" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a><a href="mailto:nazmulislam93400@gmail.com" data-email aria-label="Email" title="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a><a href="#" data-linkedin hidden target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a></div>
+</div><div class="copyright"><span>&copy; 2026 Nazmul Islam. All rights reserved.</span><span>Built with HTML, CSS &amp; JavaScript.</span></div>
+</div></footer>
+<dialog id="project-dialog" aria-labelledby="project-dialog-title">
+  <div class="dialog-header"><h2 id="project-dialog-title">Project details</h2><button type="button" class="icon-button" data-close aria-label="Close project details"><i class="bi bi-x-lg" aria-hidden="true"></i></button></div>
+  <div class="dialog-content"></div>
+</dialog>
+</body>
+</html>

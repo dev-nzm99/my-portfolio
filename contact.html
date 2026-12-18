@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Nazmul Islam</title>
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/themes.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/contact.js" defer></script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header class="site-header"><nav class="container nav-shell" aria-label="Primary navigation">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">NI</span><span>Nazmul Islam</span></a>
+<ul class="nav-links" id="main-navigation"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul>
+<div class="nav-actions"><button type="button" class="icon-button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i></button><button type="button" class="icon-button menu-toggle" aria-label="Toggle navigation" aria-controls="main-navigation" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button></div>
+</nav></header>
+<main id="main-content">
+<section class="page-hero"><div class="container"><p class="eyebrow"><i class="bi bi-envelope-paper" aria-hidden="true"></i> Contact</p><h1>Let’s start a conversation.</h1><p>Reach out for collaboration, internship opportunities, feedback, or a discussion about technology.</p></div></section>
+<section class="section-space"><div class="container"><div class="row g-4 align-items-start">
+  <div class="col-12 col-lg-4"><aside class="content-panel"><h2 class="section-title-sm">Contact information</h2><p>Connect with me through email or explore my GitHub repositories.</p>
+    <a class="contact-link" data-email href="mailto:nazmulislam93400@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i><div><span>Email</span><strong data-email="text">nazmulislam93400@gmail.com</strong></div></a>
+    <a class="contact-link" href="https://github.com/dev-nzm99" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i><div><span>GitHub</span><strong>dev-nzm99</strong></div></a>
+    <a class="contact-link" href="#" data-linkedin hidden target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i><div><span>LinkedIn</span><strong>Nazmul Islam</strong></div></a>
+    <div class="contact-note"><i class="bi bi-info-circle" aria-hidden="true"></i> The form checks your details locally and prepares an email draft. It does not send or store messages automatically.</div>
+  </aside></div>
+  <div class="col-12 col-lg-8"><section class="content-panel"><h2 class="section-title-sm">Send a message</h2><p>Fields marked with * are required.</p>
+  <form id="contact-form" class="contact-form" novalidate>
+    <div class="row g-3">
+      <div class="col-12 col-md-6 form-group"><label for="name">Full name <span class="required">*</span></label><input id="name" name="name" type="text" placeholder="Your name" required autocomplete="name" maxlength="100" aria-describedby="name-error"><span class="error" id="name-error"></span></div>
+      <div class="col-12 col-md-6 form-group"><label for="email">Email address <span class="required">*</span></label><input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" maxlength="200" aria-describedby="email-error"><span class="error" id="email-error"></span></div>
+    </div>
+    <div class="form-group"><label for="department">Department or course <span class="required">*</span></label><select id="department" name="department" required aria-describedby="department-error"><option value="">Choose a department or course</option><option>Computer Science &amp; Engineering</option><option>Information Technology</option><option>Electrical &amp; Electronic Engineering</option><option>Business Studies</option><option>Other</option><option>Not applicable</option></select><span class="error" id="department-error"></span></div>
+    <fieldset class="form-group"><legend>Areas of interest</legend><div class="check-grid">
+      <label class="option-label"><input type="checkbox" name="interests" value="Web Development"> Web Development</label>
+      <label class="option-label"><input type="checkbox" name="interests" value="Programming"> Programming</label>
+      <label class="option-label"><input type="checkbox" name="interests" value="Artificial Intelligence"> Artificial Intelligence</label>
+      <label class="option-label"><input type="checkbox" name="interests" value="Database"> Database</label>
+    </div></fieldset>
+    <fieldset class="form-group"><legend>Preferred contact method <span class="required">*</span></legend><div class="check-grid"><label class="option-label"><input type="radio" name="method" value="Email" required checked> Email</label><label class="option-label"><input type="radio" name="method" value="Phone" required> Phone</label></div></fieldset>
+    <div class="form-group" id="phone-group" hidden><label for="phone">Your phone number <span class="required">*</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+880..." maxlength="25" aria-describedby="phone-error"><span class="error" id="phone-error"></span></div>
+    <div class="form-group"><label for="message">Message or feedback <span class="required">*</span></label><textarea id="message" name="message" placeholder="Tell me what you’d like to discuss..." rows="5" maxlength="2000" required aria-describedby="message-error"></textarea><span class="error" id="message-error"></span></div>
+    <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+    <div class="button-row"><button type="submit" class="btn-site btn-primary-site"><i class="bi bi-send" aria-hidden="true"></i> Submit</button><button type="reset" class="btn-site btn-outline-site"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Reset</button><button type="button" class="btn-site btn-outline-site" id="alert-button"><i class="bi bi-bell" aria-hidden="true"></i> Alert</button><a class="btn-site btn-text" id="email-draft" href="#" hidden><i class="bi bi-envelope-arrow-up" aria-hidden="true"></i> Open email draft</a></div>
+    <noscript><p class="contact-note">JavaScript is required for the email draft form. Please use the direct email link instead.</p></noscript>
+  </form></section></div>
+</div></div></section>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-top">
+  <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">NI</span>Nazmul Islam</a><p>Aspiring software engineer · CSE student</p></div>
+  <nav aria-label="Footer navigation"><ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  <div class="social-links"><a href="https://github.com/dev-nzm99" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a><a href="mailto:nazmulislam93400@gmail.com" data-email aria-label="Email" title="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a><a href="#" data-linkedin hidden target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a></div>
+</div><div class="copyright"><span>&copy; 2026 Nazmul Islam. All rights reserved.</span><span>Built with HTML, CSS &amp; JavaScript.</span></div>
+</div></footer>
+
+</body>
+</html>
